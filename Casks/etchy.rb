@@ -1,6 +1,6 @@
 cask "etchy" do
-  version "0.6.0"
-  sha256 "55c2130ae5e3a713b2d00d0e8c95c1392f13a9654fa920d5d191d1c15089cee7"
+  version "0.7.0"
+  sha256 "3d5613a85220e2b8a25a91b45a8c602dacf79bf99eee16564bc6de38c05b75d1"
 
   url "https://github.com/Cimos/etchy/releases/download/v#{version}/etchy-viewer-v#{version}-macos-aarch64.dmg"
   name "etchy"
